@@ -1,5 +1,7 @@
 # Isolated Decision Board
 
+[![GitHub stars](https://img.shields.io/github/stars/KenLuo888/isolated-decision-board)](https://github.com/KenLuo888/isolated-decision-board) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A decision-quality skill for AI agents: **real** isolated sub-sessions (not one model
 role-playing a panel), a structured convergence step, an independent verdict, and a
 calibration loop so you can tell whether decisions actually got better.
